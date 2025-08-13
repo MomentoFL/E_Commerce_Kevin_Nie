@@ -1,0 +1,76 @@
+[
+    {
+        "img": "images/2. XP-PEN Artist 13.3 Pro.jpg",
+        "name": "XPPEN Artist 13.3 Pro",
+        "price": "$195.99",
+        "desc": "A super-portable screen with a 13.3-inch display area and featuring a convenient 3-in-1 cable design. There’s no need to use any adapter and it quickly connects to your computer. Easily place it on your tabletop or anywhere to simplify your work space and power your creativity."
+
+    },
+    {
+        "img": "images/XPPen StarG640.jpg",
+        "name": "XPPEN StarG640",
+        "price": "$39.99",
+        "desc": "Enjoy the light weight and sleek design of the new G640. The G640 is only 2mm thick, it’s as slim as all primary level graphic tablets, allowing you to carry it with you on the go."
+    },
+    {
+        "img": "images/XPPEN Deco 01.webp",
+        "name": "XPPEN Deco 01",
+        "price": "$46.96",
+        "desc": "The Deco 01's expansive tablet is big and brilliant, yet still designed to break through the limit between express keys and drawing area. The special squares design on the back and side states a retro fashion."
+    },
+    {
+        "img": "images/XPPen Artist12.jpg",
+        "name": "XPPEN Artist12",
+        "price": "$159.99",
+        "desc": "A super-portable screen with an 11.6 Inch display area, conveniently placed on your tabletop or anywhere as you like to simplify your work space."
+    },
+    {
+        "img": "images/XPPen Artist Pro 14 Gen2.webp",
+        "name": "XPPEN Artist Pro 14 Gen2",
+        "price": "$335.99",
+        "desc": "Meet the new Artist Pro 14 Drawing Display (Gen 2), armed with an X3 Pro Smart Chip Stylus. Painstakingly developed by the X-Innovation Laboratory under XPPen, this state-of-the-art combo is a huge leap forward in CG technology to liberate your inspiration and let your fingers fly over pieces of artwork."
+    },
+    {
+        "img": "images/XPPen Artist 22.jpg",
+        "name": "XPPEN Artist 22",
+        "price": "$349.99",
+        "desc": "The XPPen Artist 22 (2nd Generation) comes with a strikingly large 21.5-inch display. It features 1080p resolution, has a superb color accuracy of 86% NTSC (Adobe® RGB≥90%,sRGB≥122%), and it delivers more vibrant and realistic images and videos."
+    },
+    {
+        "img": "images/XPPen 4K UHD Artist Pro 19 Gen2.jpg",
+        "name": "XPPEN 4K UHD Artist Pro 19 Gen2",
+        "price": "$719.99",
+        "desc": "Here comes the stunning Artist Pro 19 (Gen 2). The 4K ultravision display perfectly restores the colorful art world. Equipped with X3 Pro Smart Chip stylus, Artist Pro 19 (Gen 2) brings revolutionary changes to digital art creation, empowering artists to create extraordinary masterpieces!"
+    },
+    {
+        "img": "images/UGEE M708.jpg",
+        "name": "UGEE M708",
+        "price": "$59.99",
+        "desc": "ugee M708 drawing tablet features 10 x 6 inch active area and 8 customizable shortcut keys. New upgraded PD1 battery-free stylus offers 8192 levels of pressure sensitivity to capture your most subtle pen strokes."
+    },
+    {
+        "img": "images/PicassoTab X .jpg",
+        "name": "PicassoTab X",
+        "price": "$179.95",
+        "desc": "The most affordable Art tablet that comes with a pen and a pre-installed Drawing and Animation apps for those who want to draw, make animations or take notes in the classroom."
+    },
+     {
+        "img": "images/HUION Inspiroy H1060P.webp",
+        "name": "HUION Inspiroy H1060P",
+        "price": "$42.99",
+        "desc": "HUION Inspiroy H1060P Graphics Drawing Tablet with 8192 Pressure Sensitivity Battery-Free Stylus and 12 Customized Hot Keys, 10 x 6.25 inches Digital Art Tablet for Mac, Windows PC and Android"
+    },
+     {
+        "img": "images/GAOMON PD1320 13.3 Inch.jpg",
+        "name": "GAOMON PD1320 13.3 Inch",
+        "price": "$191.99",
+        "desc": "GAOMON PD1320 13.3 Inch Full-Laminated Pen Display 120% sRGB Graphics Drawing Tablet with Tilt Support and Adjustable Leather Stand - for Windows Mac Android OS"
+    },
+     {
+        "img": "images/GAOMON PD1161.webp",
+        "name": "GAOMON PD1161",
+        "price": "$149.99",
+        "desc": "GAOMON PD1161 Drawing Tablet with Screen, Digital Art Tablet with Battery-Free Stylus, Tilt, 8 Shortcut Keys for Paint, Design, Illustration, Editing, 11.6-inch Graphics Tablet for Mac, Windows PC"
+    }
+
+]

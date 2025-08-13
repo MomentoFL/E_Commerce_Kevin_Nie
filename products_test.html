@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="products.css">
+    <script src="https://kit.fontawesome.com/02b1578c03.js" crossorigin="anonymous"></script>
+</head>
+<body>
+      <!--nav-->
+       <div class="nav">
+        <a href="contact_us.html">Contact Us</a>
+        <a href="products_test.html">Products</a>
+        <a href="index.html">Home</a>
+       </div>
+        <!--nav-->
+
+       <div class="product_grid">
+            <!-- <div class="product">
+                <img src="images/2. XP-PEN Artist 13.3 Pro.jpg" alt="">
+                <div class="details">
+                    <p class="name"></p>
+                    <p class="price"></p>
+                    <p class="desc"></p>
+                    <i class="fa-solid fa-thumbs-up"></i>
+                    <i class="fa-solid fa-thumbs-down"></i>
+                </div> -->
+            </div>
+            
+            <script>
+
+                const divClass = document.querySelector('.product_grid');
+
+                //fetch is retreiving and parsing(unstructed data into structed data) data thats formatted as JSON
+                //also JSON means JavaScript Object Notation.
+                    fetch('./product.json')
+                        .then(res => res.json())
+                        .then(data => {
+                            data.forEach(post => {
+                                // Create a new element for each post
+                                const postElement = document.createElement('div');
+                                postElement.classList.add('product', 'details');
+
+                                postElement.innerHTML = `
+                                    <img src="${post.img}">
+                                    <p class="name">${post.name}</p>
+                                    <p class="price">${post.price}</p>
+                                    <p class="desc">${post.desc}</p>
+                                `;
+
+                                divClass.appendChild(postElement);
+                            });
+                        });
+
+                    //below is the improper code, learn from this Kevin.
+
+                // const divClass = document.querySelector('.product_grid')
+                // const postElement = document.createElement('div');
+                // postElement.classList.add('product');
+                // postElement.classList.add('details');
+                // fetch('./product.json')
+                //     .then(res => res.json())
+                //     .then(data => {
+                //         data.forEach(post => {
+                //             divClass.innerHTML = `<img src="${post.img}">
+                //             <p class="name">${post.name}</p>
+                //             <p class="price">${post.price}</p>
+                //             <p class="desc">${post.desc}</p>
+                //             `
+                //              divClass.appendChild(postElement)
+                //         })
+                //     })
+            </script>
+</body>
+</html>
+
+<!--Guidelines:
+1. Photo
+2. Name
+3. Price
+4. Quick Description
+-->
